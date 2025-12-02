@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sentence-transformers
+faiss-cpu
+pandas
+numpy
+pyarrow
+torch
+rich
